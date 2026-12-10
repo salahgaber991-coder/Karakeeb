@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -15,67 +15,122 @@
 body {
     font-family: Arial, sans-serif;
     min-height: 100vh;
-    background: linear-gradient(145deg, #000000, #111111, #1b160b);
+    background: linear-gradient(160deg, #080808, #17130a, #050505);
     color: #d4af37;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 30px 20px;
+    padding: 55px 20px;
 }
 
 .container {
-    width: 100%;
-    max-width: 430px;
+    max-width: 500px;
+    margin: auto;
     text-align: center;
 }
 
-.logo {
-    font-size: 34px;
+/* LOGO CIRCLE */
+.logo-circle {
+    width: 170px;
+    height: 170px;
+    border: 6px solid #b8962e;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 35px auto 25px;
+    background: linear-gradient(145deg, #30240b, #111);
+    box-shadow: 0 0 25px rgba(212,175,55,.25);
+}
+
+.logo-circle span {
+    font-size: 55px;
     font-weight: bold;
-    letter-spacing: 3px;
-    color: #d4af37;
+    color: #e3c45c;
+    letter-spacing: 2px;
+}
+
+h1 {
+    font-size: 30px;
+    letter-spacing: 2px;
     margin-bottom: 12px;
-    text-shadow: 0 0 15px rgba(212,175,55,0.4);
+    color: #e0bd50;
 }
 
 .subtitle {
     color: #aaa;
     font-size: 15px;
-    margin-bottom: 35px;
+    margin-bottom: 65px;
 }
 
+/* LINKS */
 .links {
     display: flex;
     flex-direction: column;
-    gap: 18px;
+    gap: 22px;
 }
 
-.link {
-    display: block;
+.link-card {
+    display: flex;
+    align-items: center;
     text-decoration: none;
-    color: #d4af37;
-    border: 1px solid #b8962e;
-    padding: 17px;
-    border-radius: 12px;
-    font-size: 18px;
-    font-weight: bold;
-    background: linear-gradient(120deg, #111, #1c1c1c);
-    transition: 0.3s;
-    box-shadow: 0 4px 15px rgba(212,175,55,0.08);
+    color: #e0bd50;
+    background: linear-gradient(120deg, #171717, #242016);
+    border: 1px solid rgba(212,175,55,.55);
+    border-radius: 25px;
+    padding: 22px 20px;
+    min-height: 125px;
+    transition: .3s;
+    box-shadow: 0 5px 20px rgba(212,175,55,.07);
 }
 
-.link:hover {
-    background: #d4af37;
-    color: #000;
-    transform: translateY(-3px);
-    box-shadow: 0 5px 20px rgba(212,175,55,0.3);
+.link-card:hover {
+    transform: translateY(-4px);
+    background: #30260e;
+    border-color: #e5c65a;
+}
+
+.icon-box {
+    width: 75px;
+    height: 75px;
+    min-width: 75px;
+    border-radius: 20px;
+    background: linear-gradient(145deg, #d4af37, #a7801d);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #080808;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.link-info {
+    text-align: left;
+    flex: 1;
+    padding-left: 18px;
+}
+
+.link-info h2 {
+    font-size: 21px;
+    margin-bottom: 8px;
+    color: #f0d477;
+}
+
+.link-info p {
+    color: #aaa;
+    font-size: 14px;
+}
+
+.arrow {
+    font-size: 32px;
+    color: #d4af37;
+    padding-left: 5px;
 }
 
 .footer {
-    margin-top: 40px;
-    color: #777;
-    font-size: 12px;
+    margin-top: 75px;
+    color: #888;
+    font-size: 13px;
+    line-height: 2;
 }
+
 </style>
 </head>
 
@@ -83,34 +138,59 @@ body {
 
 <div class="container">
 
-    <div class="logo">KRAKYB STWK</div>
+    <div class="logo-circle">
+        <span>KS</span>
+    </div>
+
+    <h1>KRAKYB STWK</h1>
     <div class="subtitle">WELCOME TO OUR WORLD</div>
 
     <div class="links">
 
-        <a class="link" href="https://www.facebook.com/share/1A1bRK1Zm1/?mibextid=wwXIfr" target="_blank">
-            FACEBOOK
+        <a class="link-card" href="https://www.instagram.com/krakybstwk?gwpx=b2cydDhyamZtcnI2&utm_source=qr" target="_blank">
+            <div class="icon-box">◎</div>
+            <div class="link-info">
+                <h2>Instagram</h2>
+                <p>instagram.com</p>
+            </div>
+            <div class="arrow">↗</div>
         </a>
 
-        <a class="link" href="https://www.instagram.com/krakybstwk?gwpx=b2cydDhyamZtcnI2&utm_source=qr" target="_blank">
-            INSTAGRAM
+        <a class="link-card" href="https://www.facebook.com/share/1A1bRK1Zm1/?mibextid=wwXIfr" target="_blank">
+            <div class="icon-box">f</div>
+            <div class="link-info">
+                <h2>Facebook</h2>
+                <p>facebook.com</p>
+            </div>
+            <div class="arrow">↗</div>
         </a>
 
-        <a class="link" href="https://chat.whatsapp.com/BMQci3NROgB5F6AjSyHCi8?s=sh&p=i&mlu=4&ilr=4&iam=2" target="_blank">
-            WHATSAPP GROUP
+        <a class="link-card" href="https://chat.whatsapp.com/BMQci3NROgB5F6AjSyHCi8?s=sh&p=i&mlu=4&ilr=4&iam=2" target="_blank">
+            <div class="icon-box">✆</div>
+            <div class="link-info">
+                <h2>WhatsApp Group</h2>
+                <p>chat.whatsapp.com</p>
+            </div>
+            <div class="arrow">↗</div>
         </a>
 
-        <a class="link" href="https://www.tiktok.com/@karakeeb0?lang=ar&is_from_webapp=1&sender_device=mobile&sender_web_id=7717737705224472071" target="_blank">
-            TIKTOK
+        <a class="link-card" href="https://www.tiktok.com/@karakeeb0?lang=ar&is_from_webapp=1&sender_device=mobile&sender_web_id=7717737705224472071" target="_blank">
+            <div class="icon-box">♪</div>
+            <div class="link-info">
+                <h2>TikTok</h2>
+                <p>tiktok.com</p>
+            </div>
+            <div class="arrow">↗</div>
         </a>
 
     </div>
 
     <div class="footer">
-        © KRAKYB STWK - ALL RIGHTS RESERVED
+        KRAKYB STWK<br>
+        ALL RIGHTS RESERVED ©
     </div>
 
 </div>
 
 </body>
-</html>
+    </html>
